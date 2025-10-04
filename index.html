@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Artikel Responsif</title>
+  <style>
+    :root{
+      --primary:#800000;   
+      --bg:#fdf5e6;        
+      --text:#2c1a1a;      
+    }
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.6;
+    }
+    header{
+      background: linear-gradient(90deg,#4b0000,#800000);
+      color:white;
+      padding:1.2rem;
+      position:sticky;
+      top:0;
+      z-index:10;
+    }
+    header .wrap{
+      max-width:1000px;
+      margin:0 auto;
+      display:flex;
+      gap:1rem;
+      align-items:center;
+      justify-content:space-between;
+    }
+    nav ul{ list-style:none; margin:0; padding:0; display:flex; gap:1rem; }
+    nav a{ color:white; text-decoration:none; font-weight:600; }
+    main{ max-width:1000px; margin:1.5rem auto; padding:0 1rem; }
+    article{ background:#fffaf0; padding:1.2rem; border-radius:8px; box-shadow:0 6px 18px rgba(44,26,26,0.08); }
+    .byline{ color:#5c3b3b; font-size:0.95rem; margin-bottom:0.75rem; }
+    figure.hero img{ width:100%; height:auto; border-radius:8px; }
+    figure.hero figcaption{ font-size:0.95rem; color:#5c3b3b; margin-top:0.5rem; }
+    aside{ margin-top:1rem; padding:1rem; background:#fbeed7; border-radius:8px; }
+    #gallery{ margin-top:1.25rem; display:grid; gap:1rem; grid-template-columns:repeat(auto-fit, minmax(280px,1fr)); }
+    figure.gallery-item{ background:#fffaf0; padding:0.6rem; border-radius:8px; text-align:center; }
+    figure.gallery-item img{ width:100%; height:auto; border-radius:6px; display:block; margin:0 auto 0.5rem; }
+    footer{ margin-top:1.5rem; text-align:center; padding:1rem 0; color:#5c3b3b; }
+    a.kategori{ color:var(--primary); text-decoration:none; font-weight:600; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap">
+      <div>
+        <h1 style="margin:0; font-size:1.1rem;">KampusTech</h1>
+        <div style="font-size:0.85rem; opacity:0.95;">Berita & Artikel Teknologi Kampus</div>
+      </div>
+
+      <nav aria-label="Navigasi utama">
+        <ul>
+          <li><a href="#" class="kategori">Home</a></li>
+          <li><a href="#kategori" class="kategori">Kategori</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article>
+      <header>
+        <h2>Perkembangan Teknologi di Kampus: Laboratorium Baru & Program Riset</h2>
+        <div class="byline">
+          Oleh <strong>Siti Triyana</strong> • <time datetime="2025-10-01">1 Oktober 2025</time> • Kategori: <a href="#kategori" class="kategori">Teknologi</a>
+        </div>
+      </header>
+
+      <figure class="hero" aria-labelledby="hero-caption">
+        <img
+          src="https://images.pexels.com/photos/256381/pexels-photo-256381.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&dpr=1"
+          srcset="
+            https://images.pexels.com/photos/256381/pexels-photo-256381.jpeg?auto=compress&cs=tinysrgb&w=600&h=338&dpr=1 600w,
+            https://images.pexels.com/photos/256381/pexels-photo-256381.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&dpr=1 1200w,
+            https://images.pexels.com/photos/256381/pexels-photo-256381.jpeg?auto=compress&cs=tinysrgb&w=1800&h=1013&dpr=1 1800w"
+          sizes="(max-width:600px) 100vw, (max-width:1200px) 80vw, 1000px"
+          alt="Mahasiswa sedang bekerja di laboratorium komputer kampus"
+          width="1200"
+          height="675"
+          loading="eager"
+          decoding="async"
+        >
+        <figcaption id="hero-caption">Suasana laboratorium baru yang dilengkapi perangkat AI dan workstation berperforma tinggi.</figcaption>
+      </figure>
+
+      <section class="content">
+        <h3>Ringkasan</h3>
+        <p>Universitas Harkat Negeri baru saja meresmikan laboratorium penelitian teknologi informasi terbaru yang dilengkapi perangkat keras untuk pengembangan kecerdasan buatan, komputasi awan, dan perangkat edge.</p>
+        <p>Fokus awal meliputi pengembangan model machine learning untuk analisis data kampus, otomatisasi layanan administrasi, dan proyek-proyek IoT untuk kampus pintar.</p>
+        <p>Rencana ini diharapkan dapat mendongkrak kualitas riset kampus dan membuka kesempatan magang bagi mahasiswa di perusahaan teknologi mitra.</p>
+      </section>
+
+      <aside>
+        <h4>Tentang Penulis</h4>
+        <p><strong>Siti Triyana</strong> — Mahasiswa Teknik Informatika yang fokus pada web dan data. Aktif di laboratorium riset kampus.</p>
+
+        <h4>Baca Juga</h4>
+        <ul>
+          <li><a href="#" class="kategori">Workshop AI untuk Mahasiswa</a></li>
+          <li><a href="#" class="kategori">Panduan Publikasi Jurnal Kampus</a></li>
+        </ul>
+      </aside>
+
+      <!-- Galeri Foto (Below the Fold) -->
+      <section id="gallery">
+        <h3 style="grid-column:1/-1;">Galeri Foto Terkait</h3>
+
+        <figure class="gallery-item">
+          <img
+            src="https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=800&h=450&dpr=1"
+            alt="Perangkat workstation di laboratorium"
+            width="800" height="450"
+            loading="lazy"
+            decoding="async"
+          >
+          <figcaption>Workstation khusus untuk pelatihan deep learning.</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <img
+            src="https://images.pexels.com/photos/3182763/pexels-photo-3182763.jpeg?auto=compress&cs=tinysrgb&w=800&h=450&dpr=1"
+            alt="Mahasiswa presentasi hasil prototipe IoT"
+            width="800" height="450"
+            loading="lazy"
+            decoding="async"
+          >
+          <figcaption>Presentasi prototipe IoT untuk pengelolaan ruangan belajar.</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <picture>
+            <source srcset="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=800&h=450&dpr=1" type="image/webp">
+            <img
+              src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=800&h=450&dpr=1"
+              alt="Preview antarmuka aplikasi kampus"
+              width="800" height="450"
+              loading="lazy"
+              decoding="async"
+            >
+          </picture>
+          <figcaption>Antarmuka aplikasi manajemen riset kampus.</figcaption>
+        </figure>
+      </section>
+    </article>
+
+
+    <section style="margin-top:1rem;">
+      <h3>Tinggalkan Komentar</h3>
+      <form action="#" method="post">
+        <label for="nama">Nama:</label><br>
+        <input id="nama" name="nama" type="text" placeholder="Nama lengkap" required><br><br>
+
+        <label for="email">Email (opsional):</label><br>
+        <input id="email" name="email" type="email" placeholder="contoh@email.com"><br><br>
+
+        <label for="komen">Komentar:</label><br>
+        <textarea id="komen" name="komen" rows="3" cols="40" placeholder="Tulis komentar singkat..." required></textarea><br><br>
+
+        <input type="submit" value="Kirim">
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2025 KampusTech — Semua hak cipta.</p>
+    <nav aria-label="navigasi sekunder">
+      <a href="#hero">⬆ Kembali ke Atas</a> | 
+      <a href="#">Kebijakan Privasi</a> | 
+      <a href="#">Kontak</a>
+    </nav>
+  </footer>
+
+</body>
+</html>
